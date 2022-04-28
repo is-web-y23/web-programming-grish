@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>App</title>
+  {{> styles }}
+</head>
+<body>
+{{> header }}
+<div class="log__page">
+  <div class="log__page__content">
+    <span>Вход и регистрация</span>
+    <input class="log__page__input" type="text" name="log" placeholder="Email или ID">
+    <button class="log__page__btn">
+      <p class="log__page__txt">Продолжить</p>
+    </button>
+    <a>Войти через соц. сети</a>
+    <ul class="log__page__social">
+      <li class="social_item">
+        <a href="#"><img src="images/log_images/vk.svg" alt="vk"></a>
+      </li>
+      <li class="social_item">
+        <a href="#"><img src="images/log_images/telegram.svg" alt="telegram"></a>
+      </li>
+      <li class="social_item">
+        <a href="#"><img src="images/log_images/fb.svg" alt="facebook"></a>
+      </li>
+    </ul>
+  </div>
+</div>
+{{> footer}}
+</body>
