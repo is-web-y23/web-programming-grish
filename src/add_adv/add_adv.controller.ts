@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class AddAdvController {
   @Get()
   @Render('add_adv')
-  getFavourite() {
+  getAddAdv() {
     return;
   }
 }

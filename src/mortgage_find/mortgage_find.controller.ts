@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class MortgageFindController {
   @Get()
   @Render('mortgage_find')
-  getFavourite() {
+  getMortgage() {
     return;
   }
 }

@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class LogPageController {
   @Get('/g')
   @Render('log_page')
-  getFavourite() {
+  getLogPage() {
     return;
   }
 }

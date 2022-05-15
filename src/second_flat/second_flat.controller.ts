@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class SecondFlatController {
   @Get()
   @Render('second_flat')
-  getFavourite() {
+  getSecondFlat() {
     return;
   }
 }

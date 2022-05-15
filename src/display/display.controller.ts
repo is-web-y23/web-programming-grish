@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class DisplayController {
   @Get()
   @Render('display')
-  getFavourite() {
+  getAddAdv() {
     return;
   }
 }

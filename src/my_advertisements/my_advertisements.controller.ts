@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class MyAdvertisementsController {
   @Get()
   @Render('my_advertisements')
-  getFavourite() {
+  getAdvertisements() {
     return;
   }
 }

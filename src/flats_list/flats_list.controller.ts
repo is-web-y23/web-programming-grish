@@ -4,7 +4,7 @@ import { Controller, Get, Render } from '@nestjs/common';
 export class FlatsListController {
   @Get()
   @Render('flats_list')
-  getFavourite() {
+  getFlatsList() {
     return;
   }
 }
