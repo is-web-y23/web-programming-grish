@@ -11,16 +11,40 @@ datasource db {
 }
 
 model User {
-  id    Int     @default(autoincrement()) @id
-  email String  @unique
-  name  String?
+  id                 Int                  @id @default(autoincrement())
+  username           String
+  firstName          String
+  lastName           String
+  password           String
+  Advertisement      Advertisement[]
+  User_Favourite_adv User_Favourite_adv[]
 }
 
-model Post {
-  id        Int      @default(autoincrement()) @id
-  title     String
-  content   String?
-  published Boolean? @default(false)
-  author    User?    @relation(fields: [authorId], references: [id])
-  authorId  Int?
+model Advertisement {
+  id                 Int                  @id @default(autoincrement())
+  description        String
+  area               Int
+  metroStation       String
+  price              Int
+  pricePerMeter      Int
+  location           String
+  ceilingHeight      Int
+  rooms              Int
+  floor              Int
+  yearOfBuilding     Int
+  hasFurniture       Boolean
+  hasDiscount        Boolean
+  contactNumber      String
+  currency           String
+  author             User?                @relation(fields: [authorId], references: [id])
+  authorId           Int?
+  User_Favourite_adv User_Favourite_adv[]
+}
+
+model User_Favourite_adv {
+  id            Int            @id @default(autoincrement())
+  user_id       User?          @relation(fields: [userId], references: [id])
+  userId        Int?
+  advertisement Advertisement? @relation(fields: [advId], references: [id])
+  advId         Int?
 }
