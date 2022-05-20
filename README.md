@@ -71,3 +71,13 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](LICENSE).
+
+
+![img.png](img.png)
+
+## описание сущностей БД
+- User таблица имеет id, который инкрементится автоматически. Также имеет поля firstName и lastName для личных данных и поля с названием аккаунта и пароля к нему
+
+- Advertisement таблица также имеет уникальный id с авто инкрементом, area - площадь квартиры, authorId - id User-а, чье объявление, ceilingHeight - высота потолков, contactNumber, currency - валюта, в которой она продается/сдается, description, floor, hasDiscount, hasFurniture, location, metroStation, price, pricePerMeter, rooms, yearOfBuilding
+
+- User_Favorite_adv таблица избранных объявлений пользователя, которая связывает id объявления с id пользователя
