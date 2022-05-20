@@ -5,10 +5,10 @@
     </a>
     <ul class="nav">
       <li class="nav_item">
-        <a href="/flats_list" class="nav_item_text">Аренда</a>
+        <a href="/flats" class="nav_item_text">Аренда</a>
       </li>
       <li class="nav_item">
-        <a href="/flats_list" class="nav_item_text">Продажа</a>
+        <a href="/flats" class="nav_item_text">Продажа</a>
       </li>
       <li class="nav_item">
         <a href="/mortgage_find" class="nav_item_text">Ипотека</a>
@@ -16,7 +16,7 @@
     </ul>
   </div>
   <div class="header_buttons">
-    <button class="header_add_adv_btn" onclick="window.location.href='/add_adv'">
+    <button class="header_add_adv_btn" onclick="window.location.href='/advertisements'">
       <p class="header_add_adv_text">+&nbspДобавить&nbspобъявление</p>
     </button>
     {{#if user}}
@@ -28,16 +28,16 @@
   <button class="menu-toggle" id="menu-toggle">Menu</button>
   <ul class="popup_nav" id="popup_nav">
     <li class="popup_nav__item">
-      <a href="/flats_list" class="popup-nav_item_text">Аренда</a>
+      <a href="/flats" class="popup-nav_item_text">Аренда</a>
     </li>
     <li class="popup_nav__item">
-      <a href="/flats_list" class="popup-nav_item_text">Продажа</a>
+      <a href="/flats" class="popup-nav_item_text">Продажа</a>
     </li>
     <li class="popup_nav__item">
       <a href="/mortgage_find" class="popup-nav_item_text">Ипотека</a>
     </li>
     <div class="header_buttons active_button">
-      <button class="header_add_adv_btn" onclick="window.location.href='/add_adv'">
+      <button class="header_add_adv_btn" onclick="window.location.href='/advertisements'">
         <p class="header_add_adv_text">+&nbspДобавить&nbspобъявление</p>
       </button>
       <button class="header_enter_btn" onclick="window.location.href='/log_page'">
