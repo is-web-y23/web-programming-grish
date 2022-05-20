@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>App</title>
+  {{> styles }}
+</head>
+<body>
+{{> header }}
+<h1 class="page-title">Поиск ипотек</h1>
+<div class="filters">
+  <h3 class="filter__header">Фильтры</h3>
+  <div class="filters__inner">
+    <div class="filter__item">
+      <div class="filter__name">цена</div>
+      <label>
+        <input type="number" class="filter__value" placeholder="1 200 000">
+      </label>
+    </div>
+    <div class="filter__item">
+      <div class="filter__name">количесво&nbspкомнат</div>
+      <label>
+        <input type="number" class="filter__value" placeholder="2">
+      </label>
+    </div>
+    <div class="filter__item">
+      <div class="filter__item__name">метро</div>
+      <label>
+        <input type="text" class="filter__value" placeholder="Петроградская">
+      </label>
+    </div>
+    <div class="filter__item">
+      <div class="filter__name">процентная&nbspставка</div>
+      <label>
+        <input type="number" class="filter__value" placeholder="8.69%">
+      </label>
+    </div>
+  </div>
+</div>
+<div class="mortgage-list">
+  <div class="mortgage-list__item">
+    <img class="mortgage-list__image" src="images/mortgage_find/new-terra.png" alt="mortgage-list-1">
+    <div class="mortgage-list__info">
+      <h2 class="mortgage-list__title">New Terra</h2>
+      <h4 class="mortgage-list__subtitle">дом и парк</h4>
+      <div class="mortgage-list__buttons">
+        <a class="show-number-button" id="phone_number_5">Показать&nbspтелефон</a>
+        <button class="add-to-favourite-button">Добавить&nbspв избранное</button>
+      </div>
+    </div>
+  </div>
+  <div class="mortgage-list__item">
+    <img class="mortgage-list__image" src="images/mortgage_find/white-island.png" alt="mortgage-list-2">
+    <div class="mortgage-list__info">
+      <h2 class="mortgage-list__title">Белый Остров</h2>
+      <h4 class="mortgage-list__subtitle mortgage-list__subtitle--hidden">no subtitle</h4>
+      <div class="mortgage-list__buttons">
+        <a class="show-number-button" id="phone_number_6">Показать&nbspтелефон</a>
+        <button class="add-to-favourite-button">Добавить&nbspв избранное</button>
+      </div>
+    </div>
+  </div>
+</div>
+{{> footer}}
+</body>
