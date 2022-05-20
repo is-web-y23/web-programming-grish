@@ -1,8 +1,10 @@
 import {
   Controller,
+  Delete,
   Get,
   NotImplementedException,
   Post,
+  Put,
   Render,
 } from '@nestjs/common';
 import {
@@ -31,6 +33,22 @@ export class AdvertisementsController {
   @Render('my_advertisements')
   getAdvertisements() {
     return;
+  }
+
+  @Put('/:id')
+  @ApiOperation({ summary: 'update advertisement' })
+  @ApiOkResponse({ description: 'Advertisement updated' })
+  @ApiBadRequestResponse({ description: 'Wrong credentials' })
+  updateAdvertisement() {
+    throw new NotImplementedException();
+  }
+
+  @Delete('/:id')
+  @ApiOperation({ summary: 'delete advertisement' })
+  @ApiOkResponse({ description: 'Advertisement deleted' })
+  @ApiBadRequestResponse({ description: 'Wrong credentials' })
+  deleteAdvertisement() {
+    throw new NotImplementedException();
   }
 
   @Post()

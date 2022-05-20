@@ -18,7 +18,6 @@ import {
 export class FavouritesController {
   @ApiOperation({ summary: 'get add favourites page' })
   @ApiOkResponse({ description: 'HTML text' })
-  @ApiUnauthorizedResponse({ description: 'user is unauthorized' })
   @Get()
   @Render('favourites')
   getFavourite() {
