@@ -13,8 +13,8 @@ datasource db {
 model User {
   id                 Int                  @id @default(autoincrement())
   username           String
-  firstName          String
-  lastName           String
+  firstName          String               @default("-")
+  lastName           String               @default("-")
   password           String
   Advertisement      Advertisement[]
   User_Favourite_adv User_Favourite_adv[]

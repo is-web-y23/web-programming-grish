@@ -4,9 +4,11 @@ import {
   NotImplementedException,
   Post,
   Render,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBadRequestResponse,
+  ApiCookieAuth,
   ApiOkResponse,
   ApiOperation,
   ApiTags,

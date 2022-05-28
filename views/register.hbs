@@ -1,0 +1,22 @@
+{{> header }}
+{{ message }}
+
+<main>
+  <section class="bg_2">
+    {{#if unathorized }}
+      <p>Error: Wrong login or password</p>
+    {{/if}}
+    <h2 class="headline">Register</h2>
+    <div class="constructor center login_container">
+      <div class="form_container">
+        <form action="register" method="post">
+          <input type="text" name="username" id="login_input" placeholder="Login">
+          <input type="password" name="password" id="login_input" placeholder="Password">
+          <input type="submit" value="register" id="login_btn" class="del">
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{> footer }}

@@ -8,6 +8,8 @@ import { MortgageFindModule } from './mortgage_find/mortgage_find.module';
 import { FlatsModule } from './flats/flats.module';
 import { AdvertisementsModule } from './advertisements/advertisements.module';
 import { FavouritesModule } from './favourites/favourites.module';
+import { AuthModule } from './auth/auth.module';
+import { UserModule } from './user/user.module';
 
 @Module({
   imports: [
@@ -16,6 +18,8 @@ import { FavouritesModule } from './favourites/favourites.module';
     FlatsModule,
     AdvertisementsModule,
     FavouritesModule,
+    AuthModule,
+    UserModule,
   ],
   controllers: [AppController],
   providers: [
